@@ -1,4 +1,4 @@
-"""Append one reviewed, already-public production's source credits to index.html."""
+"""Append one reviewed, release-approved production's source credits to index.html."""
 import argparse
 import html
 import json

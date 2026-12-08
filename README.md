@@ -1,8 +1,8 @@
 # The Unlisted Archive credits
 
-Static source and licensing credits for released documentaries and Archive Notes.
+Static source and licensing credits for documentaries and Archive Notes cleared for public release.
 
-After a production is public, review its credits against the actual release. Save a JSON input outside this repository and run `python3 append_credits.py /path/to/reviewed-credits.json`. Review the index diff and commit only the index.
+Before scheduling a public release, review its credits against the approved production. Save a JSON input outside this repository and run `python3 append_credits.py /path/to/reviewed-credits.json`. Review the index diff and commit only the index.
 
 ```json
 {
